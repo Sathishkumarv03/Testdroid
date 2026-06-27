@@ -1,0 +1,25 @@
+--- TestDroid Android Sim Execution Log ---
+Date: 2026-06-23T05:55:27.373651
+Device: Google Pixel 8 Pro (Android Android 14)
+Target App: E-Commerce App (com.testdroid.ecommerce) Version: 1.0.4
+Initializing ADB connection...
+Device authorized. Mounting test package...
+Running instrumentation runner: android.support.test.runner.AndroidJUnitRunner
+------------------------------------------
+START: Login Test [Severity: critical]
+SUCCESS: Login Test completed in 1.75s
+START: Signup Test [Severity: high]
+SUCCESS: Signup Test completed in 3.06s
+START: Search Test [Severity: low]
+SUCCESS: Search Test completed in 3.19s
+START: Checkout Test [Severity: high]
+SKIPPED: Checkout Test - Skipped due to missing feature flag.
+START: Payment Test [Severity: critical]
+SUCCESS: Payment Test completed in 2.14s
+START: Profile Update Test [Severity: medium]
+SKIPPED: Profile Update Test - Skipped due to missing feature flag.
+START: Notification Test [Severity: medium]
+SUCCESS: Notification Test completed in 1.04s
+------------------------------------------
+Execution complete. Passed: 5, Failed: 0, Skipped: 2
+Total simulated time: 12.91s

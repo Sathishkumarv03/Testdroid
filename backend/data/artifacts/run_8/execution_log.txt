@@ -1,0 +1,25 @@
+--- TestDroid Android Sim Execution Log ---
+Date: 2026-06-23T05:29:02.076465
+Device: Google Pixel 8 Pro (Android 1414)
+Target App: Rider Transit App (com.testdroid.rider) Version: 3.11.0.0-smoke.0-b167
+Initializing ADB connection...
+Device authorized. Mounting test package...
+Running instrumentation runner: android.support.test.runner.AndroidJUnitRunner
+------------------------------------------
+START: Login Test [Severity: critical]
+SUCCESS: Login Test completed in 3.09s
+START: Signup Test [Severity: high]
+SUCCESS: Signup Test completed in 1.81s
+START: Search Test [Severity: low]
+SUCCESS: Search Test completed in 0.92s
+START: Checkout Test [Severity: high]
+SUCCESS: Checkout Test completed in 1.13s
+START: Payment Test [Severity: critical]
+SUCCESS: Payment Test completed in 0.65s
+START: Profile Update Test [Severity: medium]
+SUCCESS: Profile Update Test completed in 0.63s
+START: Notification Test [Severity: medium]
+SUCCESS: Notification Test completed in 0.65s
+------------------------------------------
+Execution complete. Passed: 7, Failed: 0, Skipped: 0
+Total simulated time: 8.88s

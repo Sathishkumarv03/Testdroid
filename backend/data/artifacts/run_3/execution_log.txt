@@ -1,0 +1,2 @@
+--- Simulated Log for Release Candidate Check ---
+Passed: 7, Failed: 0, Skipped: 0

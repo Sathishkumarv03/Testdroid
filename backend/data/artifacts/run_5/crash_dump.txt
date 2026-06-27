@@ -1,0 +1,2 @@
+FATAL EXCEPTION in: Login Test, Payment Test
+Process: com.testdroid.pro, PID: 12493

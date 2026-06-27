@@ -1,0 +1,25 @@
+--- TestDroid Android Sim Execution Log ---
+Date: 2026-06-23T05:55:54.621796
+Device: Google Pixel 8 Pro (Android Android 14)
+Target App: E-Commerce App (com.testdroid.ecommerce) Version: 1.0.4
+Initializing ADB connection...
+Device authorized. Mounting test package...
+Running instrumentation runner: android.support.test.runner.AndroidJUnitRunner
+------------------------------------------
+START: Login Test [Severity: critical]
+SUCCESS: Login Test completed in 1.92s
+START: Signup Test [Severity: high]
+SUCCESS: Signup Test completed in 2.32s
+START: Search Test [Severity: low]
+SUCCESS: Search Test completed in 0.81s
+START: Checkout Test [Severity: high]
+SUCCESS: Checkout Test completed in 1.85s
+START: Payment Test [Severity: critical]
+SUCCESS: Payment Test completed in 0.99s
+START: Profile Update Test [Severity: medium]
+SUCCESS: Profile Update Test completed in 0.6s
+START: Notification Test [Severity: medium]
+SUCCESS: Notification Test completed in 2.49s
+------------------------------------------
+Execution complete. Passed: 7, Failed: 0, Skipped: 0
+Total simulated time: 10.98s
